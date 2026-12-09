@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/runner/work/dotnet_learning/dotnet_learning/CSharpDay1/CSharpDay1.csproj": {}
+    "E:\\dotnet_practice\\CSharpDay1\\CSharpDay1.csproj": {}
   },
   "projects": {
-    "/home/runner/work/dotnet_learning/dotnet_learning/CSharpDay1/CSharpDay1.csproj": {
+    "E:\\dotnet_practice\\CSharpDay1\\CSharpDay1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/runner/work/dotnet_learning/dotnet_learning/CSharpDay1/CSharpDay1.csproj",
+        "projectUniqueName": "E:\\dotnet_practice\\CSharpDay1\\CSharpDay1.csproj",
         "projectName": "CSharpDay1",
-        "projectPath": "/home/runner/work/dotnet_learning/dotnet_learning/CSharpDay1/CSharpDay1.csproj",
-        "packagesPath": "/home/runner/.nuget/packages/",
-        "outputPath": "/home/runner/work/dotnet_learning/dotnet_learning/CSharpDay1/obj/",
+        "projectPath": "E:\\dotnet_practice\\CSharpDay1\\CSharpDay1.csproj",
+        "packagesPath": "C:\\Users\\Akilnanda.EK\\.nuget\\packages\\",
+        "outputPath": "E:\\dotnet_practice\\CSharpDay1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/runner/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\Akilnanda.EK\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -39,7 +39,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -61,7 +61,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
