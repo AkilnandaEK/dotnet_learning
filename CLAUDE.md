@@ -2,8 +2,8 @@
 stack: dotnet
 runtime_image: mcr.microsoft.com/dotnet/sdk:10.0
 setup: dotnet restore CSharpDay1/CSharpDay1.csproj
-lint: dotnet format CSharpDay1/CSharpDay1.csproj --verify-no-changes --no-restore
-test: dotnet test CSharpDay1/CSharpDay1.csproj --no-restore
+lint: dotnet format CSharpDay1/CSharpDay1.csproj --verify-no-changes --no-restore  # exits non-zero today: 4 known whitespace issues
+test: dotnet test CSharpDay1/CSharpDay1.csproj --no-restore  # no-op (exit 0) until a test project exists
 build: dotnet build CSharpDay1/CSharpDay1.csproj --no-restore
 default_branch: main
 protected_paths:
@@ -46,7 +46,8 @@ in-memory employee manager (add / list / find by ID) driven by a text menu.
 - Nullable reference types are enabled. Don't add new nullable warnings (`dotnet build` currently
   reports 0 warnings).
 - `dotnet format --verify-no-changes` is the lint. As of onboarding, it reports 4 pre-existing
-  whitespace issues in `EmployeeService.cs` (lines 3, 18, 26). Fix them on purpose in a separate
+  whitespace issues in `EmployeeService.cs` (two on line 3, one each on lines 18 and 26), so it
+  exits non-zero; that is expected, not a regression. Fix them on purpose in a separate
   change rather than as a side effect of unrelated work.
 
 ## What not to touch
