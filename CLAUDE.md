@@ -1,11 +1,14 @@
 ---
 stack: dotnet
 runtime_image: mcr.microsoft.com/dotnet/sdk:10.0
-# setup rewrites tracked CSharpDay1/obj files; afterwards run: git checkout -- CSharpDay1/bin CSharpDay1/obj
-setup: dotnet restore CSharpDay1/CSharpDay1.csproj
-lint: dotnet format CSharpDay1/CSharpDay1.csproj --verify-no-changes --no-restore
-test: dotnet test CSharpDay1/CSharpDay1.csproj --no-restore
-build: dotnet build CSharpDay1/CSharpDay1.csproj --no-restore
+# setup restores, then reverts the tracked bin/obj files that restore rewrites
+setup: dotnet restore CSharpDay1/CSharpDay1.csproj && git checkout -- CSharpDay1/bin CSharpDay1/obj
+# lint is expected to fail (exit non-zero) until the whitespace errors in EmployeeService.cs are fixed
+lint: dotnet format CSharpDay1/CSharpDay1.csproj --verify-no-changes
+# test finds no tests and exits 0; it gives no coverage until a test project exists
+test: dotnet test CSharpDay1/CSharpDay1.csproj
+# build and test rewrite tracked bin/obj files; run git checkout -- CSharpDay1/bin CSharpDay1/obj afterwards
+build: dotnet build CSharpDay1/CSharpDay1.csproj
 default_branch: main
 protected_paths:
   - .github/workflows/**
