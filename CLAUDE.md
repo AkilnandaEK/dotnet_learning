@@ -2,6 +2,7 @@
 stack: dotnet
 runtime_image: mcr.microsoft.com/dotnet/sdk:10.0
 setup: dotnet restore CSharpDay1/CSharpDay1.csproj
+# lint currently fails (exit 2): whitespace issues in EmployeeService.cs, to be fixed in a formatting task
 lint: dotnet format CSharpDay1/CSharpDay1.csproj --verify-no-changes --no-restore
 test: dotnet test CSharpDay1/CSharpDay1.csproj --no-restore
 build: dotnet build CSharpDay1/CSharpDay1.csproj --no-restore
