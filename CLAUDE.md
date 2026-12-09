@@ -1,6 +1,7 @@
 ---
 stack: dotnet
 runtime_image: mcr.microsoft.com/dotnet/sdk:10.0
+# setup rewrites tracked CSharpDay1/obj files; afterwards run: git checkout -- CSharpDay1/bin CSharpDay1/obj
 setup: dotnet restore CSharpDay1/CSharpDay1.csproj
 lint: dotnet format CSharpDay1/CSharpDay1.csproj --verify-no-changes --no-restore
 test: dotnet test CSharpDay1/CSharpDay1.csproj --no-restore
@@ -11,6 +12,7 @@ protected_paths:
   - .github/agent/**
   - CSharpDay1/bin/**
   - CSharpDay1/obj/**
+  - .agent-base/**
 related_repos: []
 ---
 
